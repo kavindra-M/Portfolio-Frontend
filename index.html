@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kavindra M – Frontend Developer</title>
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--text:#1b2437;--muted:#5b6578;--accent:#1f3a6e;--accent2:#3b82f6;--line:#dfe4ee;--hero:#14213d;--herotext:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--card:#161e33;--text:#e8ecf5;--muted:#9aa5bd;--accent:#8fb4ff;--accent2:#5b9bff;--line:#27314d;--hero:#0a0f1d;--herotext:#fff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--card:#161e33;--text:#e8ecf5;--muted:#9aa5bd;--accent:#8fb4ff;--accent2:#5b9bff;--line:#27314d;--hero:#0a0f1d;--herotext:#fff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent2);text-decoration:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:12px 16px;font-size:14px}
+nav a{color:var(--text);font-weight:500}
+nav a:hover{color:var(--accent2)}
+.hero{background:var(--hero);color:var(--herotext);text-align:center;padding:72px 20px 64px}
+.hero h1{margin:0;font-size:clamp(34px,7vw,56px);letter-spacing:1px}
+.hero h2{margin:6px 0 18px;font-weight:400;font-size:clamp(18px,3vw,24px);opacity:.85}
+.hero p.meta{margin:0 auto 24px;max-width:720px;opacity:.8;font-size:14px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:10px 20px;border-radius:8px;font-weight:600;font-size:14px;border:1px solid #fff;color:#fff}
+.btn.fill{background:var(--accent2);border-color:var(--accent2)}
+main{max-width:900px;margin:0 auto;padding:0 20px 40px}
+section{padding-top:48px}
+h3{font-size:22px;margin:0 0 18px;padding-bottom:8px;border-bottom:2px solid var(--accent);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.card h4{margin:0;font-size:17px}
+.sub{color:var(--muted);font-size:14px;font-style:italic}
+.date{font-weight:600;font-size:14px}
+ul{margin:10px 0 0;padding-left:20px}
+li{margin-bottom:4px}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:12px 16px}
+.skills b{color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px}
+.links{margin-top:12px;font-size:14px;font-weight:600}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+@media(max-width:520px){.skills{grid-template-columns:1fr;gap:4px}.skills b{margin-top:8px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+<h1>KAVINDRA M</h1>
+<h2>Frontend Developer</h2>
+<p class="meta">Krishnagiri, Tamil Nadu, India</p>
+<div class="btns">
+<a class="btn fill" href="#projects">View Projects</a>
+<a class="btn" href="https://github.com/kavindra-M" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/kavindra-m-984b442bb" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</header>
+
+<main>
+<section id="about">
+<h3>Career Objective</h3>
+<div class="card">Entry-level Frontend Developer with hands-on experience building responsive, user-friendly web interfaces using HTML, CSS, JavaScript, and React.js. Completed a frontend development internship and built a job portal and an e-commerce website. Seeking an entry-level role to create innovative web experiences.</div>
+</section>
+
+<section id="education">
+<h3>Education</h3>
+<div class="card"><div class="row"><h4>B.E., Computer Science and Engineering</h4><span class="date">2023 – 2027</span></div>
+<div class="row"><span class="sub">PSV College of Engineering and Technology, Krishnagiri, Tamil Nadu</span><span>CGPA: 8.0</span></div></div>
+<div class="card"><div class="row"><h4>Higher Secondary (Class XII)</h4><span class="date">2023</span></div>
+<div class="row"><span class="sub">Don Bosco Matriculation Higher Secondary School, Krishnagiri, TN</span><span>Score: 78%</span></div></div>
+</section>
+
+<section id="skills">
+<h3>Technical Skills</h3>
+<div class="card skills">
+<b>Frontend</b><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">React.js</span><span class="tag">API Integrations</span></div>
+<b>Tools &amp; Concepts</b><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">RESTful APIs</span><span class="tag">Responsive Design</span><span class="tag">UI/UX</span></div>
+<b>Programming</b><div class="tags"><span class="tag">Python</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h3>Experience</h3>
+<div class="card"><div class="row"><h4>Frontend Development Intern – Codec Technologies</h4><span class="date">Dec 2025 – Jan 2026</span></div>
+<ul><li>Built and maintained responsive web application features using React.js.</li>
+<li>Collaborated with the development team to improve UI/UX and performance within sprint timelines.</li></ul></div>
+</section>
+
+<section id="projects">
+<h3>Projects</h3>
+<div class="card"><h4>E-Commerce Website</h4>
+<ul><li>Developed a modern online shopping website with product listing, cart, and secure checkout UI.</li>
+<li>Implemented responsive design across all devices and used local storage for cart management.</li></ul>
+<div class="links"><a href="https://github.com/kavindra-M/Shopkart-Frontend-Proj.git" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+<div class="card"><h4>CareerCraft Job Portal</h4>
+<ul><li>Created a job portal connecting job seekers and recruiters.</li>
+<li>Implemented job search, apply, and profile features with a clean, user-friendly interface.</li></ul>
+<div class="links"><a href="https://github.com/kavindra-M/Careercraft-Frontend-proj.git" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+</section>
+
+<section id="certifications">
+<h3>Certifications</h3>
+<div class="card"><ul style="margin:0">
+<li>Full Stack Development – CodeEmy Technology (Feb 2026)</li>
+<li>Diploma in Computer Applications (DCA) – CSC Education (Sep 2023)</li>
+<li>One-day Hands-on Training on Hadoop – JRM Infotech, Krishnagiri</li>
+<li>Value Added Course: “Talent Hunt, Evolvify &amp; Blog Website” – Innovative Academy Services</li></ul></div>
+<h3 style="margin-top:32px">Languages</h3>
+<div class="card"><b>English</b> – Good &nbsp;|&nbsp; <b>Tamil</b> – Native</div>
+</section>
+
+<section id="contact">
+<h3>Contact</h3>
+<div class="contact">
+<div class="card"><b>Email</b><br><a href="mailto:kavindram163@gmail.com">kavindram163@gmail.com</a></div>
+<div class="card"><b>Phone</b><br><a href="tel:+916374410258">+91 6374410258</a></div>
+<div class="card"><b>GitHub</b><br><a href="https://github.com/kavindra-M" target="_blank" rel="noopener">github.com/kavindra-M</a></div>
+<div class="card"><b>LinkedIn</b><br><a href="https://www.linkedin.com/in/kavindra-m-984b442bb" target="_blank" rel="noopener">linkedin.com/in/kavindra-m</a></div>
+</div>
+</section>
+</main>
+<footer>© 2026 Kavindra M · Krishnagiri, Tamil Nadu, India</footer>
+</body>
+</html>
